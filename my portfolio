@@ -1,0 +1,235 @@
+# Build a personalized single-file website for Shaikh Muhammad Arsalan
+# Save as /mnt/data/shaikh-muhammad-arsalan-portfolio.html
+
+name = "Shaikh Muhammad Arsalan"
+title = "QA Executive & Compliance Analyst"
+tagline = "Turning data and compliance into digital excellence — precision, quality, and trust at every step."
+city = "Karachi, Pakistan"
+email = "shaikhmuhammadarsalan39@gmail.com"
+phone_display = "+92 316 1025345"
+phone_wa = "923161025345"  # WhatsApp international format without "+"
+linkedin_url = "#"  # Placeholder until provided
+
+skills = [
+"Quality Assurance & Compliance Monitoring",
+"Process Documentation & Reporting",
+"Client Communication & Case Handling",
+"Data Management & Analysis",
+"Excel & Google Sheets Proficiency",
+"Team Performance Tracking",
+"Digital Marketing Fundamentals",
+"eCommerce Consulting (Amazon & Shopify)",
+"SEO & Keyword Optimization",
+"Branding & Visual Identity Support",
+"Email & Chat Communication Handling",
+"Social Media Strategy (TikTok / YouTube Ads)",
+"Conflict Resolution & Client Retention",
+"Project Coordination",
+"Attention to Detail & Time Management",
+"Basic Graphic Designing",
+]
+
+experience = [
+    {
+        "role": "QA Executive & Compliance Analyst",
+        "company": "Techsolit",
+        "dates": "Mar 2024 – Present",
+        "bullets": [
+            "Ensured client communication quality through detailed monitoring on Dialpad and MightyCall.",
+            "Prepared daily and weekly QA reports to track user performance and compliance adherence.",
+            "Handled case documentation, client issue analysis, and dispute tracking.",
+        ]
+    },
+    {
+        "role": "Freelance Digital Marketer & eCommerce Consultant",
+        "company": "Self-employed",
+        "dates": "2023 – Present",
+        "bullets": [
+            "Worked on branding strategies, social media campaigns, and ad optimization.",
+            "Provided consultancy for Amazon and Shopify product setup and online store improvement.",
+        ]
+    }
+]
+
+about_para1 = ("I’m a QA Executive & Compliance Analyst with a strong foundation in quality assurance, "
+               "compliance documentation, and process optimization. Over the past year, I’ve worked on "
+               "maintaining quality standards, monitoring team performance, and ensuring seamless client satisfaction.")
+about_para2 = ("Beyond QA, I’m also developing my expertise in digital marketing, eCommerce strategy, and branding — "
+               "combining analytical precision with creative insight to deliver measurable impact.")
+
+quote = ("“Quality isn’t just about checking boxes — it’s about building trust, consistency, and growth.”"
+         " — Shaikh Muhammad Arsalan, QA & Compliance Professional")
+
+html = f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{name} — Portfolio</title>
+<meta name="description" content="{name} — Personal website & portfolio" />
+<style>
+  :root{{--bg:#0b1220; --card:#0f172a; --muted:#94a3b8; --text:#e2e8f0; --acc:#38bdf8; --ring:#1e293b;}}
+  *{{box-sizing:border-box}}
+  html,body{{margin:0;padding:0;background:linear-gradient(180deg, #0b1220 0%, #0d1424 100%);color:var(--text);font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,Noto Sans,"Helvetica Neue",Arial,"Apple Color Emoji","Segoe UI Emoji"}}
+  a{{color:var(--acc);text-decoration:none}}
+  a:hover{{text-decoration:underline}}
+  .container{{max-width:1080px;margin:0 auto;padding:32px 20px}}
+  .nav{{position:sticky;top:0;backdrop-filter:blur(8px);background:#0b1220cc;border-bottom:1px solid #0f1a2b; z-index:50}}
+  .nav-inner{{display:flex;align-items:center;justify-content:space-between;height:64px}}
+  .brand{{font-weight:700;letter-spacing:.3px}}
+  .menu a{{margin-left:20px;font-size:14px;color:#cbd5e1}}
+  .hero{{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center;padding:48px 0}}
+  .badge{{display:inline-flex;align-items:center;gap:8px;background:#0c1b30;border:1px solid #14243c;padding:8px 12px;border-radius:100px;font-size:12px;color:#cbd5e1}}
+  h1{{font-size:40px;line-height:1.2;margin:16px 0 6px}}
+  .tag{{color:var(--muted);font-size:18px}}
+  .cta{{display:flex;gap:12px;margin-top:18px;flex-wrap:wrap}}
+  .btn{{display:inline-flex;align-items:center;gap:10px;border:1px solid #1f2a44;background:#091527;color:#e6f0ff;padding:10px 16px;border-radius:14px}}
+  .btn.primary{{background:#0ea5e9;border-color:#22d3ee;color:#00111a}}
+  .row{{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}}
+  .card{{background:var(--card);border:1px solid #17233a;border-radius:18px;padding:18px}}
+  .card h3{{margin:0 0 6px;font-size:18px}}
+  .muted{{color:var(--muted);font-size:14px}}
+  .skills{{display:flex;flex-wrap:wrap;gap:8px}}
+  .chip{{border:1px solid #20304f;padding:6px 10px;border-radius:999px;font-size:13px;color:#cfe7ff}}
+  .section{{padding:28px 0}}
+  .section h2{{font-size:22px;margin:0 0 10px}}
+  ul.clean{{list-style:disc;margin:8px 0 0 18px;padding:0}}
+  .grid-2{{display:grid;grid-template-columns:1fr 1fr;gap:16px}}
+  .footer{{border-top:1px solid #14243c;margin-top:24px;padding:22px 0;color:#93a4c1;font-size:14px}}
+  .avatar{{aspect-ratio:1/1;border-radius:18px;background:linear-gradient(135deg,#0e1b2f,#182338);border:1px solid #17233a}}
+  .pill{{display:inline-block;padding:2px 8px;border:1px solid #1b2a46;border-radius:999px;color:#b5c7e6;font-size:12px}}
+  .kpis{{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}}
+  @media (max-width:900px){{.hero{{grid-template-columns:1fr}}.row{{grid-template-columns:1fr}}.grid-2{{grid-template-columns:1fr}}}}
+</style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <div class="brand">{name}</div>
+      <div class="menu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="container hero">
+    <div>
+      <span class="badge">Available for consulting</span>
+      <h1>{title}</h1>
+      <p class="tag">{tagline}</p>
+      <div class="kpis">
+        <span class="pill">Quality, Compliance, Trust</span>
+        <span class="pill">Data‑driven reporting</span>
+        <span class="pill">Client satisfaction</span>
+      </div>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Work with me</a>
+        <a class="btn" href="mailto:{email}">Email</a>
+        <a class="btn" href="https://wa.me/{phone_wa}" target="_blank" rel="noreferrer">WhatsApp</a>
+      </div>
+      <p class="muted" style="margin-top:10px">{city} · <a href="mailto:{email}">{email}</a> · {phone_display}</p>
+    </div>
+    <div class="avatar" aria-label="Profile placeholder image"></div>
+  </header>
+
+  <main class="container">
+    <section id="about" class="section">
+      <h2>About</h2>
+      <div class="grid-2">
+        <p class="card">{about_para1}</p>
+        <p class="card">{about_para2}</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <div class="card skills">
+        {''.join(f'<span class="chip">{s}</span>' for s in skills)}
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+      <div class="row">
+        <div class="card">
+          <h3>QA & Compliance Reporting Suite</h3>
+          <p class="muted">Automated daily/weekly QA scorecards and compliance trackers to surface risk early.</p>
+          <p><a href="#" target="_blank" rel="noreferrer">View</a></p>
+        </div>
+        <div class="card">
+          <h3>Client Communication Quality Monitor</h3>
+          <p class="muted">Dialpad/MightyCall review workflow improving response consistency and tone.</p>
+          <p><a href="#" target="_blank" rel="noreferrer">View</a></p>
+        </div>
+        <div class="card">
+          <h3>eCommerce Optimization Mini‑Playbook</h3>
+          <p class="muted">Amazon/Shopify listing tweaks, SEO keywords, and branding guidelines for fast wins.</p>
+          <p><a href="#" target="_blank" rel="noreferrer">View</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="row">
+        <div class="card">
+          <h3>{experience[0]['role']}</h3>
+          <div class="muted">{experience[0]['company']} • {experience[0]['dates']}</div>
+          <ul class="clean">
+            {''.join(f'<li>{b}</li>' for b in experience[0]['bullets'])}
+          </ul>
+        </div>
+        <div class="card">
+          <h3>{experience[1]['role']}</h3>
+          <div class="muted">{experience[1]['company']} • {experience[1]['dates']}</div>
+          <ul class="clean">
+            {''.join(f'<li>{b}</li>' for b in experience[1]['bullets'])}
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Quote</h3>
+          <div class="muted">{quote}</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+      <div class="grid-2">
+        <div class="card">
+          <p><strong>Email:</strong> <a href="mailto:{email}">{email}</a><br/>
+             <strong>Phone/WA:</strong> <a href="https://wa.me/{phone_wa}" target="_blank" rel="noreferrer">{phone_display}</a><br/>
+             <strong>LinkedIn:</strong> <a href="{linkedin_url}" target="_blank" rel="noreferrer">LinkedIn Profile</a> <!-- Replace '#' with actual URL --> </p>
+          <p><a class="btn primary" href="mailto:{email}?subject=Consulting%20inquiry">Email Me</a></p>
+        </div>
+        <form class="card" onsubmit="event.preventDefault(); alert('This offline form is a demo. Use the email/WhatsApp buttons to contact.');">
+          <div class="muted">Quick note (demo):</div>
+          <div style="display:grid;gap:10px;margin-top:10px">
+            <input required placeholder="Your name" style="padding:10px;border-radius:12px;border:1px solid var(--ring);background:#0a1528;color:var(--text)">
+            <input type="email" required placeholder="Email" style="padding:10px;border-radius:12px;border:1px solid var(--ring);background:#0a1528;color:var(--text)">
+            <input placeholder="Subject" style="padding:10px;border-radius:12px;border:1px solid var(--ring);background:#0a1528;color:var(--text)">
+            <textarea required placeholder="How can I help?" rows="5" style="padding:10px;border-radius:12px;border:1px solid var(--ring);background:#0a1528;color:var(--text)"></textarea>
+            <button class="btn primary" type="submit">Send</button>
+          </div>
+          <p class="muted" style="margin-top:10px">*Offline demo. Replace with your form endpoint if you host it.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <div>© <span id="year"></span> {name}. All rights reserved.</div>
+    <div><a href="#top">Back to top</a></div>
+  </footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear()</script>
+</body>
+</html>"""
+
+out_path = "/mnt/data/shaikh-muhammad-arsalan-portfolio.html"
+with open(out_path,"w",encoding="utf-8") as f:
+    f.write(html)
+out_path
